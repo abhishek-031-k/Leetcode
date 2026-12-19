@@ -1,15 +1,13 @@
 class Solution {
 public:
     void sortColors(vector<int>& nums) {
-        vector<int> freq(3, 0);
-        for (int x : nums)freq[x]++;
-        int k = 0;
-        for (int i = 0; i < nums.size(); i++) {
-            while (k < 2 && freq[k] == 0) {
-                k++;
-            }
-            nums[i] = k;
-            freq[k]--;
-        }
+      int n = nums.size();
+      if(n == 1)return;
+      int low = 0, mid = 0, high = n-1;
+      while(mid <= high){
+        if(nums[mid] == 0)swap(nums[low++], nums[mid++]);
+        else if(nums[mid] == 1)mid++;
+        else swap(nums[mid], nums[high--]);
+      }
     }
 };
