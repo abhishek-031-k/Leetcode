@@ -825,6 +825,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/abhishek-031-k/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/abhishek-031-k/Leetcode/tree/master/0229-majority-element-ii) |
 ## Quickselect
 |  |
 | ------- |
